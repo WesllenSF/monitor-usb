@@ -13,6 +13,10 @@
   <a href="https://github.com/WesllenSF/monitor-usb/raw/main/APK/MonitorUSB.apk">
     <img src="https://img.shields.io/badge/BAIXAR%20APP-Android%207%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Baixar o app" height="56">
   </a>
+  &nbsp;
+  <a href="https://livepix.gg/wesllensf">
+    <img src="https://img.shields.io/badge/APOIAR%20O%20PROJETO-Pix-FF5252?style=for-the-badge&logo=pix&logoColor=white" alt="Apoiar o projeto" height="56">
+  </a>
 </p>
 
 <p align="center"><sub>Versão 1.0 · cerca de 10 MB · toque no botão acima direto pelo celular</sub></p>
@@ -55,13 +59,44 @@ quiser e compartilhar com quem precisar.
 download, revender, colocar anúncios em cópias ou incluí-lo em produto ou serviço pago.
 Veja a [licença](#-licença).
 
-## 🤝 Contribua
+## 🙌 Como ajudar
 
-Melhorias são muito bem-vindas!
+O app é e continua gratuito. Se ele foi útil para você, existem três formas de ajudar —
+escolha a que puder.
 
-- Achou um problema ou tem uma ideia? Abra uma [issue](https://github.com/WesllenSF/monitor-usb/issues).
-- Quer mexer no código? Faça um *fork*, crie sua alteração e abra um *pull request*.
-- Testou com uma placa de captura diferente? Conte nas issues se funcionou — isso ajuda outras pessoas.
+### 1. Com uma contribuição (Pix)
+
+Qualquer valor ajuda a manter o projeto, comprar placas de captura para testes e lançar
+novas versões. A contribuição é **voluntária** e não libera nenhum recurso extra: o app é
+igual para todo mundo.
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://livepix.gg/wesllensf">
+        <img src="docs/apoie-qrcode.svg" width="200" alt="QR code para contribuir pelo LivePix">
+      </a>
+    </td>
+    <td>
+      <b>Pelo celular:</b> toque no link<br>
+      👉 <a href="https://livepix.gg/wesllensf"><b>livepix.gg/wesllensf</b></a><br><br>
+      <b>Pelo computador:</b> aponte a câmera do celular para o QR code ao lado.<br><br>
+      Na página, escolha o valor e pague com <b>Pix</b>.
+    </td>
+  </tr>
+</table>
+
+### 2. Sem gastar nada
+
+- ⭐ Dê uma **estrela** no repositório (botão *Star* no topo da página).
+- 📤 **Compartilhe** o app com quem usa placa de captura: streamers, igrejas, escolas, técnicos.
+- 🐞 Achou um problema ou tem uma ideia? Abra uma [issue](https://github.com/WesllenSF/monitor-usb/issues).
+- 🎥 Testou com uma placa diferente? Conte nas [issues](https://github.com/WesllenSF/monitor-usb/issues)
+  o modelo e se funcionou — isso ajuda outras pessoas.
+
+### 3. Com código
+
+Faça um *fork*, crie sua melhoria e abra um *pull request*. Toda ajuda é bem-vinda.
 
 ### Compilar o projeto
 
