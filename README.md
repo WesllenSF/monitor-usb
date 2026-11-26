@@ -11,11 +11,11 @@
 
 <p align="center">
   <a href="https://github.com/WesllenSF/monitor-usb/raw/main/APK/MonitorUSB.apk">
-    <img src="https://img.shields.io/badge/BAIXAR%20APP-Android%207%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Baixar o app" height="56">
+    <img src="docs/botao-baixar.svg" alt="Baixar o app" height="56">
   </a>
   &nbsp;
   <a href="https://livepix.gg/wesllensf">
-    <img src="https://img.shields.io/badge/APOIAR%20O%20PROJETO-Pix-FF5252?style=for-the-badge&logo=pix&logoColor=white" alt="Apoiar o projeto" height="56">
+    <img src="docs/botao-apoiar.svg" alt="Apoiar o projeto" height="56">
   </a>
 </p>
 
