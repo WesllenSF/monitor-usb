@@ -19,7 +19,7 @@
   </a>
 </p>
 
-<p align="center"><sub>Versão 1.0 · cerca de 10 MB · toque no botão acima direto pelo celular</sub></p>
+<p align="center"><sub>Versão 1.0.1 · cerca de 10 MB · toque no botão acima direto pelo celular</sub></p>
 
 ---
 

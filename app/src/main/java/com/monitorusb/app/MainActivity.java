@@ -126,8 +126,9 @@ public class MainActivity extends Activity {
         IntentFilter f = new IntentFilter();
         f.addAction(UsbManager.ACTION_USB_DEVICE_ATTACHED);
         f.addAction(UsbManager.ACTION_USB_DEVICE_DETACHED);
+        // NOT_EXPORTED: só o sistema (USB) entrega esses avisos; outros apps não conseguem forjá-los
         if (Build.VERSION.SDK_INT >= 33) {
-            registerReceiver(usbReceiver, f, Context.RECEIVER_EXPORTED);
+            registerReceiver(usbReceiver, f, Context.RECEIVER_NOT_EXPORTED);
         } else {
             registerReceiver(usbReceiver, f);
         }

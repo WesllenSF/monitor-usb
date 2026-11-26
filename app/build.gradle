@@ -7,8 +7,8 @@ android {
         applicationId 'com.monitorusb.app'
         minSdk 24
         targetSdk 34
-        versionCode 1
-        versionName '1.0'
+        versionCode 2
+        versionName '1.0.1'
     }
     // Chave de release fica fora do controle de versão (keystore.properties + release.jks)
     def ksFile = rootProject.file('keystore.properties')
