@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_bg">#070B14</color>
+    <color name="accent">#4FC3F7</color>
+    <color name="card_bg">#EE121A2B</color>
+</resources>

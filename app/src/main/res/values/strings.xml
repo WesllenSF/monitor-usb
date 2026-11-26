@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Monitor USB</string>
+    <string name="no_monitor">Nenhum monitor identificado</string>
+    <string name="choose_device">Escolher dispositivo para exibir</string>
+    <string name="connecting">Conectando…</string>
+    <string name="camera_permission_needed">O Android exige a permissão de câmera para acessar placas de captura USB.</string>
+    <string name="usb_permission_denied">Permissão USB negada para este dispositivo.</string>
+    <string name="open_failed">Não foi possível abrir o dispositivo: %1$s</string>
+    <string name="device_lost">Dispositivo desconectado</string>
+    <string name="hint_message">Para sair ou trocar de monitor, clique e segure na tela</string>
+    <string name="hint_dont_show">Não exibir novamente</string>
+    <string name="hint_close">Fechar (%1$d)</string>
+</resources>

@@ -1,0 +1,19 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+release.jks
+keystore.properties
+
+# Nunca publicar chaves/assinatura nem binários
+*.jks
+*.keystore
+*.apk
+*.aab
+.DS_Store
+captures/
+
+# Exceção: o APK de instalação manual é publicado de propósito
+!APK/
+!APK/MonitorUSB.apk

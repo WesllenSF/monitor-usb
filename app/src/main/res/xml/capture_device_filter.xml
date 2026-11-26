@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dispositivos de vídeo UVC (classe 0x0E) e compostos com IAD (0xEF/0x02) -->
+    <usb-device class="14" />
+    <usb-device class="239" subclass="2" />
+</resources>
